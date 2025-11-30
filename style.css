@@ -1,0 +1,74 @@
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body {
+  background: linear-gradient(180deg, #bcade1, #ac96e5);
+  margin: 0;
+  padding: 20px;
+}
+.container {
+  max-width: 640px;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px 22px;
+  box-shadow: 0 6px 18px rgba(30,30,30,0.08);
+}
+h1 { margin-top: 0;
+   text-align: center;
+   text-decoration: underline; }
+label {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #eee;
+}
+select[name="gender"] {
+  color: #222;
+  border: 1px solid #cfc6d9;
+  border-radius: 6px;
+  padding: 8px;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='black'><path d='M2 4 L6 8 L10 4'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+}
+
+select[name="gender"]:valid {
+  background-color: #e2ebf7;   
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+button[type="submit"]:hover {
+  background-color: lightgreen;
+  color: black;
+  cursor:pointer;
+}
+button.secondary:hover {
+  background-color: #ac96e5;
+  color:white;
+}
+button[type="submit"] { background: green; color: #fff; }
+button.secondary { background: #eee; color: #333;  margin-left:auto; }
